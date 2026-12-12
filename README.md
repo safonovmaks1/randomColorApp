@@ -68,6 +68,3 @@ npm run build
 
 </details>
 
-## Author
-
-Maksim Safonov
